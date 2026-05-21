@@ -1,0 +1,1 @@
+# QSVM-Quantum-Classical-SVM-for-Deepfake-Audio-Detection
